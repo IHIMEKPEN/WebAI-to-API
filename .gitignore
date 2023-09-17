@@ -1,0 +1,12 @@
+# Project exclude paths
+.venv
+demploys/
+Issues/
+/src/Config.conf
+/src/__pycache__
+/src/adapter/
+src/claude_stream.py
+.idea/
+Changes.txt
+config.bat
+node_modules
